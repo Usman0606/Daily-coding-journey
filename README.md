@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/Usman0606/Daily-coding-journey/tree/master/0219-contains-duplicate-ii) |
 | [0275-h-index-ii](https://github.com/Usman0606/Daily-coding-journey/tree/master/0275-h-index-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/Usman0606/Daily-coding-journey/tree/master/0349-intersection-of-two-arrays) |
+| [0566-reshape-the-matrix](https://github.com/Usman0606/Daily-coding-journey/tree/master/0566-reshape-the-matrix) |
 | [0643-maximum-average-subarray-i](https://github.com/Usman0606/Daily-coding-journey/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/Usman0606/Daily-coding-journey/tree/master/0704-binary-search) |
 | [0735-asteroid-collision](https://github.com/Usman0606/Daily-coding-journey/tree/master/0735-asteroid-collision) |
@@ -187,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0566-reshape-the-matrix](https://github.com/Usman0606/Daily-coding-journey/tree/master/0566-reshape-the-matrix) |
 | [0735-asteroid-collision](https://github.com/Usman0606/Daily-coding-journey/tree/master/0735-asteroid-collision) |
 | [0867-transpose-matrix](https://github.com/Usman0606/Daily-coding-journey/tree/master/0867-transpose-matrix) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Usman0606/Daily-coding-journey/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -213,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0566-reshape-the-matrix](https://github.com/Usman0606/Daily-coding-journey/tree/master/0566-reshape-the-matrix) |
 | [0867-transpose-matrix](https://github.com/Usman0606/Daily-coding-journey/tree/master/0867-transpose-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/Usman0606/Daily-coding-journey/tree/master/1572-matrix-diagonal-sum) |
 <!---LeetCode Topics End-->
