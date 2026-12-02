@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0739-daily-temperatures](https://github.com/Usman0606/Daily-coding-journey/tree/master/0739-daily-temperatures) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Usman0606/Daily-coding-journey/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Usman0606/Daily-coding-journey/tree/master/0852-peak-index-in-a-mountain-array) |
+| [0867-transpose-matrix](https://github.com/Usman0606/Daily-coding-journey/tree/master/0867-transpose-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/Usman0606/Daily-coding-journey/tree/master/1572-matrix-diagonal-sum) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Usman0606/Daily-coding-journey/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Hash Table
@@ -187,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0735-asteroid-collision](https://github.com/Usman0606/Daily-coding-journey/tree/master/0735-asteroid-collision) |
+| [0867-transpose-matrix](https://github.com/Usman0606/Daily-coding-journey/tree/master/0867-transpose-matrix) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Usman0606/Daily-coding-journey/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Monotonic Stack
 |  |
@@ -211,5 +213,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0867-transpose-matrix](https://github.com/Usman0606/Daily-coding-journey/tree/master/0867-transpose-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/Usman0606/Daily-coding-journey/tree/master/1572-matrix-diagonal-sum) |
 <!---LeetCode Topics End-->
