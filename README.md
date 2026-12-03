@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/Usman0606/Daily-coding-journey/tree/master/0162-find-peak-element) |
 | [0217-contains-duplicate](https://github.com/Usman0606/Daily-coding-journey/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/Usman0606/Daily-coding-journey/tree/master/0219-contains-duplicate-ii) |
+| [0268-missing-number](https://github.com/Usman0606/Daily-coding-journey/tree/master/0268-missing-number) |
 | [0275-h-index-ii](https://github.com/Usman0606/Daily-coding-journey/tree/master/0275-h-index-ii) |
 | [0283-move-zeroes](https://github.com/Usman0606/Daily-coding-journey/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/Usman0606/Daily-coding-journey/tree/master/0349-intersection-of-two-arrays) |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/Usman0606/Daily-coding-journey/tree/master/0160-intersection-of-two-linked-lists) |
 | [0217-contains-duplicate](https://github.com/Usman0606/Daily-coding-journey/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/Usman0606/Daily-coding-journey/tree/master/0219-contains-duplicate-ii) |
+| [0268-missing-number](https://github.com/Usman0606/Daily-coding-journey/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Usman0606/Daily-coding-journey/tree/master/0349-intersection-of-two-arrays) |
 ## Two Pointers
 |  |
@@ -74,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Usman0606/Daily-coding-journey/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Usman0606/Daily-coding-journey/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0162-find-peak-element](https://github.com/Usman0606/Daily-coding-journey/tree/master/0162-find-peak-element) |
+| [0268-missing-number](https://github.com/Usman0606/Daily-coding-journey/tree/master/0268-missing-number) |
 | [0275-h-index-ii](https://github.com/Usman0606/Daily-coding-journey/tree/master/0275-h-index-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/Usman0606/Daily-coding-journey/tree/master/0349-intersection-of-two-arrays) |
 | [0441-arranging-coins](https://github.com/Usman0606/Daily-coding-journey/tree/master/0441-arranging-coins) |
@@ -87,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/Usman0606/Daily-coding-journey/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/Usman0606/Daily-coding-journey/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/Usman0606/Daily-coding-journey/tree/master/0066-plus-one) |
+| [0268-missing-number](https://github.com/Usman0606/Daily-coding-journey/tree/master/0268-missing-number) |
 | [0441-arranging-coins](https://github.com/Usman0606/Daily-coding-journey/tree/master/0441-arranging-coins) |
 | [0504-base-7](https://github.com/Usman0606/Daily-coding-journey/tree/master/0504-base-7) |
 | [0509-fibonacci-number](https://github.com/Usman0606/Daily-coding-journey/tree/master/0509-fibonacci-number) |
@@ -138,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/Usman0606/Daily-coding-journey/tree/master/0078-subsets) |
+| [0268-missing-number](https://github.com/Usman0606/Daily-coding-journey/tree/master/0268-missing-number) |
 ## Stack
 |  |
 | ------- |
@@ -158,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/Usman0606/Daily-coding-journey/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Usman0606/Daily-coding-journey/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/Usman0606/Daily-coding-journey/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/Usman0606/Daily-coding-journey/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Usman0606/Daily-coding-journey/tree/master/0349-intersection-of-two-arrays) |
 ## Quicksort
 |  |
