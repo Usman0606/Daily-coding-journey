@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Usman0606/Daily-coding-journey/tree/master/0268-missing-number) |
 | [0275-h-index-ii](https://github.com/Usman0606/Daily-coding-journey/tree/master/0275-h-index-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/Usman0606/Daily-coding-journey/tree/master/0349-intersection-of-two-arrays) |
+| [0367-valid-perfect-square](https://github.com/Usman0606/Daily-coding-journey/tree/master/0367-valid-perfect-square) |
 | [0441-arranging-coins](https://github.com/Usman0606/Daily-coding-journey/tree/master/0441-arranging-coins) |
 | [0704-binary-search](https://github.com/Usman0606/Daily-coding-journey/tree/master/0704-binary-search) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Usman0606/Daily-coding-journey/tree/master/0744-find-smallest-letter-greater-than-target) |
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/Usman0606/Daily-coding-journey/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/Usman0606/Daily-coding-journey/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/Usman0606/Daily-coding-journey/tree/master/0268-missing-number) |
+| [0367-valid-perfect-square](https://github.com/Usman0606/Daily-coding-journey/tree/master/0367-valid-perfect-square) |
 | [0441-arranging-coins](https://github.com/Usman0606/Daily-coding-journey/tree/master/0441-arranging-coins) |
 | [0504-base-7](https://github.com/Usman0606/Daily-coding-journey/tree/master/0504-base-7) |
 | [0509-fibonacci-number](https://github.com/Usman0606/Daily-coding-journey/tree/master/0509-fibonacci-number) |
