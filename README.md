@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Usman0606/Daily-coding-journey/tree/master/0001-two-sum) |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Usman0606/Daily-coding-journey/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/Usman0606/Daily-coding-journey/tree/master/0013-roman-to-integer) |
 | [0049-group-anagrams](https://github.com/Usman0606/Daily-coding-journey/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/Usman0606/Daily-coding-journey/tree/master/0128-longest-consecutive-sequence) |
@@ -110,11 +111,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Usman0606/Daily-coding-journey/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0219-contains-duplicate-ii](https://github.com/Usman0606/Daily-coding-journey/tree/master/0219-contains-duplicate-ii) |
 | [0643-maximum-average-subarray-i](https://github.com/Usman0606/Daily-coding-journey/tree/master/0643-maximum-average-subarray-i) |
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Usman0606/Daily-coding-journey/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/Usman0606/Daily-coding-journey/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/Usman0606/Daily-coding-journey/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/Usman0606/Daily-coding-journey/tree/master/0022-generate-parentheses) |
