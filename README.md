@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0852-peak-index-in-a-mountain-array](https://github.com/Usman0606/Daily-coding-journey/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0867-transpose-matrix](https://github.com/Usman0606/Daily-coding-journey/tree/master/0867-transpose-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/Usman0606/Daily-coding-journey/tree/master/1572-matrix-diagonal-sum) |
+| [1909-remove-one-element-to-make-the-array-strictly-increasing](https://github.com/Usman0606/Daily-coding-journey/tree/master/1909-remove-one-element-to-make-the-array-strictly-increasing) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Usman0606/Daily-coding-journey/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Hash Table
 |  |
