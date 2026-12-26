@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Usman0606/Daily-coding-journey/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Usman0606/Daily-coding-journey/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0867-transpose-matrix](https://github.com/Usman0606/Daily-coding-journey/tree/master/0867-transpose-matrix) |
+| [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Usman0606/Daily-coding-journey/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1572-matrix-diagonal-sum](https://github.com/Usman0606/Daily-coding-journey/tree/master/1572-matrix-diagonal-sum) |
 | [1909-remove-one-element-to-make-the-array-strictly-increasing](https://github.com/Usman0606/Daily-coding-journey/tree/master/1909-remove-one-element-to-make-the-array-strictly-increasing) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Usman0606/Daily-coding-journey/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/Usman0606/Daily-coding-journey/tree/master/0704-binary-search) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Usman0606/Daily-coding-journey/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Usman0606/Daily-coding-journey/tree/master/0852-peak-index-in-a-mountain-array) |
+| [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Usman0606/Daily-coding-journey/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 ## Math
 |  |
 | ------- |
